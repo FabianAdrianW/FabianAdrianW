@@ -18,10 +18,11 @@ Currently building **[Eyelingo](https://www.eyelingo.app)** — a language-learn
 |---|---|
 | **[spec-first](https://github.com/FabianAdrianW/spec-first)** | One normative rule traced from spec clause through prompt contract, runtime validator and fallback path to measured results. Every claim checkable against public code; every number reproducible by a script in the repo. |
 | **[eyelingo](https://github.com/FabianAdrianW/eyelingo)** | Ambient language-learning platform in production. AI tutor (Lex), conversational partner (Alex), SM-2 spaced repetition, CAT-lite adaptive onboarding, grammar banks across 14 languages (A1–C2). ~800 commits since May 2026. |
-| **[Wspolnota](https://github.com/FabianAdrianW/Wspolnota)** *(work in progress)* | App for my housing community (React + Supabase), early stage. Designed around an LLM assistant with tool calling that acts with the resident's own permissions, and a pipeline that emails contractors, reads prices from their replies and reports the cheapest quote. |
 | **[Future-advisor](https://github.com/FabianAdrianW/Future-advisor)** (Kompas karier) | Offline-first PWA helping young people choose a career: 2,370 occupations as a branching tree, with descriptions, core skills, a path to each job and city-adjusted pay. Content is AI-assisted and not yet reviewed by practitioners. |
+| **[Ekipa — party games](https://github.com/FabianAdrianW/Gra_imprezowa)** ([play](https://fabianadrianw.github.io/Gra_imprezowa/)) | Four party games on one phone — Taboo-, Impostor-, Codenames- and Heads Up-style. Offline-first PWA with ~1,700 hand-curated Polish prompts, no backend: service worker, Web Audio, Wake Lock and tilt-to-answer via device sensors. |
 | **[fluffy3dgenerator](https://github.com/FabianAdrianW/fluffy3dgenerator)** | Browser-based 3D creature generator with an integrated AI chat — built as a concept piece for a cosmetics brand. |
 | **[nacomi_strony](https://github.com/FabianAdrianW/nacomi_strony)** | UX/UI redesign concept for a Polish natural-cosmetics brand. |
+| **[Wspolnota](https://github.com/FabianAdrianW/Wspolnota)** *(work in progress)* | App for my housing community (React + Supabase), early stage. Designed around an LLM assistant with tool calling that acts with the resident's own permissions, and a pipeline that emails contractors, reads prices from their replies and reports the cheapest quote. |
 
 ### Client work
 
